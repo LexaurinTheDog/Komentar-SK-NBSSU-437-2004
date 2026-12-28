@@ -22,6 +22,15 @@ V súčasnosti má ustanovenie význam najmä pri dlhodobo sa vyvíjajúcich cho
 
 Príklad: Úraz sa stal v júni 2004, posudok o sťažení spoločenského uplatnenia bol vydaný v roku 2005. Pretože poškodenie vzniklo pred účinnosťou zákona, hodnotenie sa spravuje doterajšími predpismi, a nie sadzbami prílohy č. 1 tohto zákona.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [10Sžsk/39/2017](https://obcan.justice.sk/content/public/item/e77f8ad9-ddd2-4403-8f87-aa5415102828) — 18. 7. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžsk-39-2017.md)
+  > „Z uvedeného je zrejmé, že z hľadiska systematického usporiadania treba rozlišovať pojmy bolesť, sťaženie spoločenského uplatnenia a pojmy výška náhrady za bolesť a výška náhrady za sťaženie spoločenského uplatnenia. S prihliadnutím na to, ak by sa podľa § 11 ods. 1 citovaného zákona mala podľa doterajších predpisov posudzovať náhrada za bolesť a náhrada za sťaženie spoločenského uplatnenia, muselo by to byť v tomto ustanovení výslovne uvedené. Znenie § 11 ods. 1 zákona č. 437/2004 Z.z. však predpokladá, že podľa doterajších predpisov sa bude posudzovať bolesť a sťaženie spoločenského uplatnenia, nie však výška náhrady za bolesť a výška náhrady za sťaženie spoločenského uplatnenia.“
+- *NS SR* [1Sžso/27/2015](https://obcan.justice.sk/content/public/item/1a6db0d3-a7ac-44b6-9107-1b7d049ef236) — 27. 7. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-27-2015.md)
+  > „Pojmy bolesť, sťaženie spoločenského uplatnenia a pojmy výška náhrady za bolesť a výška náhrady za sťaženie spoločenského uplatnenia nie sú totožné, preto podľa § 11 ods. 1 zákona č. 437/2004 Z. z. treba podľa doterajších predpisov posudzovať bolesť a sťaženie spoločenského uplatnenia a ich hodnotenie, ale výška náhrady za sťaženie spoločenského uplatnenia sa riadi zákonom č. 437/2004 Z.z. " (Rozhodnutie bolo publikované v Zbierke stanovísk Najvyššieho súdu Slovenskej republiky a rozhodnutí súdov Slovenskej republiky pod č. R 47/2010).“
+  >
+  > „Odvolací súd považuje takýto výklad za správny a plne sa s ním stotožňuje. Zo znenia ustanovenia § 11 ods. 1 zák. č. 437/2004 Z.z. potom jednoznačne vyplýva, že podľa doterajších predpisov sa bude posudzovať sťaženie spoločenského uplatnenia ako aj jeho hodnotenie podľa sadzieb stanovených v doterajších predpisoch, nie však výška náhrady.“
+
 ### § 12
 
 **Znenie predpisu:**

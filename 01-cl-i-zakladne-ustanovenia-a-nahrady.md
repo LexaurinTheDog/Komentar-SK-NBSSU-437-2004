@@ -50,6 +50,11 @@ Písmeno d) určuje posudzujúceho lekára. Spravidla ním je lekár, ktorý po�
 
 Príklad: Poškodenú po dopravnej nehode ošetrili na chirurgii, operovali na ortopédii a doliečil ju ambulantný ortopéd. Posudzujúcim lekárom je ambulantný ortopéd, ktorý ju liečil naposledy; zdravotná dokumentácia z predchádzajúcich pracovísk sa mu poskytne podľa § 7 ods. 2.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Cdo/209/2017](https://www.nsud.sk/data/att/256/543645.bcae44.pdf) — 21. 6. 2018, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-209-2017.md)
+  > „Pri rozhodovaní o zvýšení náhrady za sťaženie spoločenského uplatnenia súd zohľadňuje jednak tie stránky, ktoré sú spoločné pre život všetkých ľudí (možnosť vykonávať bežné životné úkony, postarať sa o svoju hygienu, stravovanie, obliekať sa, žiť prípadne rodinným životom, realizovať sa v partnerskom vzťahu, mať deti), jednak tie stránky, ktoré sú osobitné u každého jednotlivca zvlášť vzhľadom na jeho spoločenské dovtedajšie pôsobenie (stupeň jeho angažovanosti v najrozmanitejších sférach spoločenského života, za ktoré už doterajšia súdna prax považuje napríklad oblasť kultúry, športu, umenia, politiky, vedy).“
+
 ### § 3 — Náhrada za bolesť
 
 **Znenie predpisu:**
@@ -72,6 +77,17 @@ Odsek 4 priznáva nárok na ďalšiu náhradu za bolesť, ak sa po skončení li
 
 Príklad: Poškodený dostal náhradu za bolesť za zlomeninu predkolenia. O dva roky neskôr sa pre nepredvídanú komplikáciu hojenia vykoná korekčná operácia. Bolesť spojená s touto operáciou sa ohodnotí novým lekárskym posudkom podľa najbližšej porovnateľnej položky prílohy č. 1 a poškodený má nárok na ďalšiu náhradu.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [7Sžsk/26/2021](https://obcan.justice.sk/content/public/item/9b2f3022-a9ac-42e2-b1b9-1e5a9563100e) — 27. 4. 2022, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-7Sžsk-26-2021.md)
+  > „Náhrada za bolesť spolu s náhradou za sťaženie spoločenského uplatnenia chápané v režime zákona č. 461/2003 Z.z. sú jednorazové peňažné dávky poskytované zo systému úrazového poistenia (§ 3 ods. 1, § 4 ods. 1 zákona č. 437/2004 Z.z.).“
+  >
+  > „Podstata poskytovania úrazovej dávky v podobe náhrady za bolesť potom spočíva v primeranej kompenzácii bolesti ako ujmy spôsobenej poškodením na zdraví následkom pracovného úrazu alebo choroby z povolania, jeho liečením alebo odstraňovaním jeho následkov.“
+- *NS SR* [9Sžso/13/2015](https://obcan.justice.sk/content/public/item/29a31127-9d83-41f0-96a5-21880e606fbc) — 25. 1. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sžso-13-2015.md)
+  > „Už z tohto vymedzenia je zrejmé, že pri náhrade za bolesť sa môžu v zmysle § 3 ods. 3 zákona č. 437/2004 Z.z. použiť iba sadzby, určené za iné poškodenie na zdraví, s ktorým ho možno najlepšie porovnať z hľadiska bolesti, teda možno vychádzať len z inej sadzby, najlepšie porovnateľnej iba v rámci časti I. (pri úraze) alebo časti III. (pri chorobe z povolania) prílohy č. 1 tohto zákona.“
+  >
+  > „Z uvedeného dôvodu sa odvolací súd stotožnil s názorom krajského súdu, že zákon č. 437/2004 Z.z. neumožňuje analogické použitie sadzieb za sťaženie spoločenského uplatnenia na účely náhrady za bolesť a naopak.“
+
 ### § 4 — Náhrada za sťaženie spoločenského uplatnenia
 
 **Znenie predpisu:**
@@ -93,6 +109,13 @@ Odsek 4 upravuje prípad nepredvídaného zhoršenia následkov. Ak sa poškoden
 Vzťah k § 4 ods. 1 je dôležitý: ak pôvodný posudok predpokladal zhoršenie a zohľadnil ho v bodoch, ďalší nárok podľa odseku 4 nevznikne. Kvalita prognózy v pôvodnom posudku má preto priamy vplyv na to, či bude možné neskôr žiadať doplatok.
 
 Príklad: Za následky poranenia kolena bolo pôvodne priznaných 300 bodov. Neskôr sa nepredvídane rozvinie poúrazová artróza a nový posudok ohodnotí stav na 500 bodov. Poškodenému patrí ďalšia náhrada za 200 bodov.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/63/2019](https://obcan.justice.sk/content/public/item/f6308c96-a1e1-4d47-8fc8-a4dad7ecda74) — 29. 7. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-63-2019.md)
+  > „V tomto smere najvyšší súd uvádza, že priznanie nároku na náhradu za sťaženie spoločenského uplatnenia sa v zmysle § 4 ods. 2 zákona č. 437/2004 Z.z. realizuje na základe lekárskeho posudku, v rámci ktorého prichádza k bodovému lekárskemu posúdeniu pracovného úrazu alebo choroby z povolania.“
+  >
+  > „Uvedené poškodenia na zdraví sú ohodnotené určitou sumou bodov s ohľadom na zákonom definované a ohraničené zásady hodnotenia aj celkové rozpätie možných priznaných bodov pre konkrétny pracovný úraz alebo chorobu z povolania.“
 
 ### § 5 — Výška náhrady za bolesť a výška náhrady za sťaženie spoločenského uplatnenia
 
@@ -125,6 +148,13 @@ Odsek 4 ukladá Ministerstvu zdravotníctva Slovenskej republiky ustanoviť vý�
 Odsek 5 umožňuje súdu v prípadoch hodných osobitného zreteľa zvýšiť náhradu za sťaženie spoločenského uplatnenia najviac o 50 %. Príkladom takého prípadu je podľa zákona uznanie invalidity (poznámka pod čiarou odkazuje na § 70 až § 73 zákona č. 461/2003 Z. z.). Zvýšenie sa týka len náhrady za sťaženie spoločenského uplatnenia, nie náhrady za bolesť, a môže ho urobiť len súd. Hranicu 50 % preberá aj § 6 ods. 1 ako strop pre dohodu o vyrovnaní. Odlišuje sa od zvýšenia podľa § 10 ods. 4, ktoré robí posudzujúci lekár na úrovni bodov; kým lekárske zvýšenie pôsobí na úrovni bodového hodnotenia, súdne zvýšenie pôsobí na úrovni peňažnej sumy, a zákon ich vzájomný súbeh výslovne nevylučuje.
 
 Príklad: Ak hodnota bodu pre rok vzniku nároku po zaokrúhlení predstavuje X eur, náhrada za 150 bodov bolestného je 150 × X eur. Ak súd pri sťažení spoločenského uplatnenia ohodnotenom na 1 000 bodov zistí, že poškodený bol uznaný za invalidného, môže náhradu zvýšiť až na 1 500 × X eur.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [6Cdo/176/2022](https://obcan.justice.sk/content/public/item/6195ccd1-e500-4db5-bf4f-e3f5cc6251e6) — 30. 11. 2023, uznesenie · [karta rozhodnutia](judikatura/NS-SR-6Cdo-176-2022.md)
+  > „Najvyšší súd totiž napríklad v rozsudku z 21. júna 2018 sp. zn. 3Cdo/209/2017 uviedol: „Zvýšenie náhrady za sťaženie spoločenského uplatnenia v zmysle § 5 ods. 5 zákona č. 437/2004 Z. z. sa neobmedzuje len na prípady vysokej úrovne predchádzajúceho uplatnenia poškodeného v spoločnosti (v kultúrnej, umeleckej, športovej a podobnej sfére života), ale je opodstatnené aj v prípadoch ďalších, v ktorých to odôvodňujú individuálne okolnosti zistené vykonaným dokazovaním. V praxi všeobecných súdov ide o okolnosti najrozmanitejšej povahy, ktoré môžu, avšak nemusia odzrkadľovať mieru spoločenského angažovania sa poškodeného pred škodovou udalosťou.“
+  >
+  > „Tento princíp vyžaduje, aby existoval vzťah primeranosti medzi priznanou výškou náhrady a spôsobenou ujmou (3Cdo/464/2015). V rozhodnutí sp. zn. 3Cdo/192/2015 najvyšší súd uviedol, že dôvod zasiahnuť do úvahy odvolacieho súdu o výške odškodnenia za sťaženie spoločenského uplatnenia podľa § 5 ods. 5 zákona č. 437/2004 Z. z. dovolacím súdom by mohol byť daný len v prípade, ak by bola porušená zásada primeranosti.“
 
 ### § 6 — Dohoda o vyrovnaní
 

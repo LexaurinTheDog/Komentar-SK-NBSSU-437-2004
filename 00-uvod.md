@@ -4,7 +4,7 @@
 
 ## O tomto komentári
 
-Komentár vychádza z konsolidovaného znenia zverejneného na štátnom portáli [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 8. 2014**, ktoré je ku dňu spracovania 8. 12. 2026 posledným zverejneným časovým znením; budúce znenia neboli zverejnené). Doslovné znenie bolo prevzaté strojovo a jeho zhoda so zdrojom je overená automaticky. Výklad nevyužíva komerčné právne databázy. **Judikatúra nie je súčasťou tejto verzie** komentára.
+Komentár vychádza z konsolidovaného znenia zverejneného na štátnom portáli [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 8. 2014**, ktoré je ku dňu spracovania 8. 12. 2026 posledným zverejneným časovým znením; budúce znenia neboli zverejnené). Doslovné znenie bolo prevzaté strojovo a jeho zhoda so zdrojom je overená automaticky. Výklad nevyužíva komerčné právne databázy. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára.
 
 ## Základné údaje
 

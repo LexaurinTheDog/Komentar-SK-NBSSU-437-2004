@@ -38,6 +38,11 @@ Odsek 6 je korekčným mechanizmom. Ak vzniknú dôvodné pochybnosti o správno
 
 Príklad: Poisťovateľ dostane so súhlasom poškodeného posudok, v ktorom je ľahký otras mozgu ohodnotený hornou hranicou položky pre ťažký stupeň. Pre zjavný nesúlad medzi diagnózou a položkou môže požiadať o znalecký posudok podľa odseku 6.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/121/2022](https://obcan.justice.sk/content/public/item/e053af28-46f2-4922-8f9a-14c4af061cd6) — 31. 1. 2024, rozsudok · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-121-2022.md)
+  > „V súvislosti s touto námietkou najvyšší správny súd konštatuje, že žalobcom označené ustanovenie § 7 ods. 6 zákona č. 437/2004 Z. z. nezakladá povinnosť správneho orgánu požiadať o vypracovanie znaleckého posudku, ale naopak právo osôb uvedených v § 7 ods. 3 a 4 zákona č. 437/2004 Z. z. postupovať podľa tohto ustanovenia.“
+
 ### § 8
 
 **Znenie predpisu:**
@@ -80,6 +85,17 @@ Odsek 5 odkazuje na vzor lekárskeho posudku v prílohe č. 2, ktorý zjednocuje
 
 Príklad: Pri ťažkom poranení ruky sa posudok o bolestnom vydá po skončení liečby po niekoľkých mesiacoch, kým posudok o sťažení spoločenského uplatnenia sa vydá až po uplynutí jedného roka, keď je zrejmý konečný rozsah obmedzenia hybnosti prstov.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [9Sžsk/60/2019](https://obcan.justice.sk/content/public/item/70166e04-4f4d-42d7-af8b-fedade36d55f) — 30. 6. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-9Sžsk-60-2019.md)
+  > „Na to, aby mohol byť vyslovený definitívny záver o neexistencii nároku žalobkyne, bolo najskôr potrebné vyhodnotiť lekársky posudok vyhotovený v súlade s ust. § 8 zákona č. 437/2004 Z. z. v čase po ustálení zdravotného stavu žalobkyne.“
+  >
+  > „Zhodne s názorom krajského súdu kasačný súd zastáva názor, že správne orgány mali žalobkyňu oboznámiť s tým, že predložený posudok nie je vypracovaný v súlade s § 8 ods. 4 zákona č. 437/2004 Z. z. a dať jej možnosť, aby tento nedostatok v správnom konaní odstránila.“
+- *NS SR* [7Sžso/6/2016](https://www.nsud.sk/data/att/91a/686131.99b88e.pdf) — 26. 10. 2017, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžso-6-2016.md)
+  > „Zákon č. 437/2004 Z.z. v § 4 ods. 2 výslovne stanovuje, že náhrada za sťaženie spoločenského uplatnenia sa poskytuje na základe lekárskeho posudku vypracovaného v zmysle § 7 a § 8 zákona č. 437/2004 Z.z., ktoré určujú, kto takýto posudok spracúva, ako aj jeho obsahové náležitosti, vrátane celkového počtu bodov, pričom z neho musí byť zrejmé, na základe akých skutočností k tomuto počtu posudzujúci lekár dospel. Určenie výšky náhrady za sťaženie spoločenského uplatnenia bolo teda zákonom zverené posudzujúcim lekárom“
+  >
+  > „Podľa rozhodnutia Najvyššieho súdu Slovenskej republiky uverejneného v Zbierke stanovísk NS a súdov SR pod č. R 75/2012 však z tohto kontrolného oprávnenia nemožno vyvodzovať kompetenciu posudkového lekára na úpravu (krátenie) bodového ohodnotenia, stanoveného v lekárskom posudku vydanom v súlade so zákonom č. 437/2004 Z.z..“
+
 ### § 9 — Zásady na hodnotenie bolesti
 
 **Znenie predpisu:**
@@ -118,6 +134,13 @@ Odsek 7 upravuje súbeh viacerých poškodení. Bolesť sa hodnotí za každé p
 
 Príklad: Úplná zlomenina dolného konca vretennej kosti s posunutím úlomkov je v prílohe č. 1 ohodnotená 60 bodmi. Ak išlo o zlomeninu s ranou a liečenie sa skomplikovalo infekciou rany, ktorá ho predĺžila, môže lekár hodnotenie zvýšiť až o polovicu; pri súbehu viacerých dôvodov podľa odseku 5 však nesmie prekročiť 120 bodov. Ak bola zlomenina liečená operáciou, použije sa samostatná položka pre zlomeninu liečenú operáciou a zvýšenie pre operačný výkon podľa odseku 5 písm. c) sa už neuplatní.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžso/8/2015](https://obcan.justice.sk/content/public/item/d0de1ad0-3768-4b1a-b833-198e06e16f8e) — 28. 6. 2016, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžso-8-2015.md)
+  > „Najvyšší súd k uvedenému uvádza, že rovnako ako krajský súd zastáva názor, že nesprávnosť v lekárskom posudku nie je výsledkom posudzovania zdravotného stavu žiadateľa, ale v predmetnej veci ide o právne posúdenie aplikácie § 9 ods. 5, 6 a 7 zákona č. 437/2004 Z. z., ktoré nie je oprávnený vykonať znalec, ale žalovaná.“
+  >
+  > „Uvedený postup ako vyplýva z predchádzajúcich rozhodnutí (napr. rozsudok sp. zn. 1Sžso/52/2013 zo dňa 12. augusta 2014) Najvyšší súd označil za súladný so zákonom, nakoľko účelom ustanovenia § 9 ods. 7 veta druhá zák. č. 437/2004 Z. z. pre situáciu je spôsobenia viacerých poškodení zdravia na tom istom orgáne alebo končatine, stanoviť limitáciu bodového hodnotenia bolesti, ktoré bez tohto obmedzenia mohli prekročiť svojim aritmetickým súčtom jednotlivých čiastkových poškodení toho istého orgánu alebo končatiny hodnotu, ktorá je zákonodarcom stanovená pre omnoho ťažšie následky poškodenia zdravia spôsobené anatomickou alebo funkčnou stratou orgánu alebo končatiny. U poškodení na zdraví, ktoré sa nekoncentrujú na ten istý orgán alebo končatinu, zákonodarca takúto limitáciu hodnotenia bolesti neuplatňuje.“
+
 ### § 10 — Zásady na hodnotenie sťaženia spoločenského uplatnenia
 
 **Znenie predpisu:**
@@ -151,3 +174,10 @@ Odsek 6 rieši predchádzajúce poškodenie zdravia. Ak vznikli následky v org�
 Odsek 7 dopĺňa § 4 ods. 4 o metodiku pri nepredvídanom zhoršení následkov: hodnotenie sa vykoná novým lekárskym posudkom, v ktorom sa od bodového hodnotenia zodpovedajúceho stavu po zhoršení odpočíta bodové hodnotenie z pôvodného posudku. Odsek 8 rozširuje pravidlá § 9 ods. 7 a 8 o sčítavaní bodov, strope pri tom istom orgáne či končatine a zákaze dvojitého hodnotenia aj na sťaženie spoločenského uplatnenia.
 
 Príklad: Mladý profesionálny hudobník utrpí trvalé obmedzenie pohyblivosti prstov. Základné bodové hodnotenie podľa II. časti prílohy č. 1 môže lekár s ohľadom na stratu možnosti uplatniť sa v živote, ktorú mal v danom veku, zvýšiť až na dvojnásobok. Ak mal pred úrazom na tej istej ruke už zníženú pohyblivosť po starom zranení a jej rozsah nemožno presne zistiť, hodnotenie nových následkov nesmie prekročiť tri štvrtiny sadzby.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [7Sžsk/119/2018](https://www.nsud.sk/data/att/5c5/515265.a11ea6.pdf) — 26. 2. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Sžsk-119-2018.md)
+  > „V dôvodoch posudku sa znalec čisto vo všeobecne rovine zaoberá podmienkami pre priznanie zvýšenia hodnoty bodového hodnotenia sťaženia spoločenského uplatnenia podľa § 10 ods. 4 uvedeného zákona. Keďže ide o otázku právnu, znalcovi ani neprináleží právne posudzovanie aplikácie uvedenej právnej normy, čo patrí do výlučnej právomoci Sociálnej poisťovne. K otázke zvýšenia hodnoty bodového hodnotenia sťaženia spoločenského uplatnenia podľa § 10 ods. 4 uvedeného zákona v prípade žalobcu, by sa mohol znalec vyjadriť až po preukázaní nepriaznivých dôsledkov poškodenia zdravia žalobcu v dôsledku úrazu pre životné úkony žalobcu ako poškodeného pri uspokojovaní jeho životných a spoločenských potrieb, vyplývajúcich z objektívnych skutočností.“
+- *NS SR* [9Sžsk/50/2020](https://www.nsud.sk/data/att/5d9/502279.53ffcd.pdf) — 26. 5. 2021 · [karta rozhodnutia](judikatura/NS-SR-9Sžsk-50-2020.md)
+  > „V tejto súvislosti kasačný súd poukazuje na to, že ohodnotenie akejkoľvek položky SSU, uvedenej v prílohe zákona č. 437/2004 Z. z., sa v lekárskom posudku uskutočňuje cez jej základné bodové ohodnotenie posudzujúcim lekárom s tou výnimkou, že v zmysle § 10 ods. 8 zákona č. 437/2004 Z. z., ak je poškodenie na zdraví svojimi znakmi zahrnuté v položke iného poškodenia na zdraví, bolesť/SSU za takéto poškodenie na zdraví sa nehodnotí osobitne.“
