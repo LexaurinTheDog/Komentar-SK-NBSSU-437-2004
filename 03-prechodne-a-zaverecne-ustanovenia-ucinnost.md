@@ -31,6 +31,10 @@ Príklad: Úraz sa stal v júni 2004, posudok o sťažení spoločenského uplat
   >
   > „Odvolací súd považuje takýto výklad za správny a plne sa s ním stotožňuje. Zo znenia ustanovenia § 11 ods. 1 zák. č. 437/2004 Z.z. potom jednoznačne vyplýva, že podľa doterajších predpisov sa bude posudzovať sťaženie spoločenského uplatnenia ako aj jeho hodnotenie podľa sadzieb stanovených v doterajších predpisoch, nie však výška náhrady.“
 
+**Rozhodný čas pri náhrade za následky staršieho úrazu.** Najvyšší súd v bode 16 na základe odseku 1 použil vyhlášku č. 32/1965 Zb. V bodoch 17 až 21 potom rozlíšil zvýšenie náhrady za sťaženie spoločenského uplatnenia do dvojnásobku a mimoriadne zvýšenie nad túto hranicu. V posudzovanej veci prijal dvojnásobok.
+
+*NS SR, rozsudok zo dňa 25. 4. 2017, [5Cdo/215/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=147142), ECLI:SK:NSSR:2017:7705200390.1.*
+
 ### § 12
 
 **Znenie predpisu:**
